@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tienda de Motos</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f4f4f4; }
+    .container { max-width: 900px; margin: 0 auto; padding: 30px; }
+    h1 { text-align: center; }
+    .motos-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 35px;
+    }
+    .moto-card {
+      background: #fff;
+      border-radius: 9px;
+      padding: 13px;
+      box-shadow: 0 2px 8px rgba(24,24,24,0.09);
+      text-align: center;
+      transition: box-shadow 0.2s;
+    }
+    .moto-card:hover { box-shadow: 0 2px 16px rgba(80,0,0,0.15);}
+    .moto-card img {
+      max-width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .moto-card h2 { font-size: 1.1em; margin: 12px 0 5px 0; }
+    .moto-card p { margin: 7px 0; }
+    .moto-card button {
+      background: #1
